@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>ورود</h2>
+<form method="post">
+  {{ form.hidden_tag() }}
+  <div><label>ایمیل</label><br>{{ form.email(size=40) }}</div>
+  <div><label>رمز عبور</label><br>{{ form.password(size=40) }}</div>
+  <div>{{ form.remember() }} <label>مرا به خاطر بسپار</label></div>
+  <div style="margin-top:12px">{{ form.submit(class_='btn') }}</div>
+</form>
+{% endblock %}

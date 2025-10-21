@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>خوش آمدید به فروشگاه برنج طبرستان</h2>
+<p>این یک نسخه نمونه است. محصولات هنوز وارد نشده‌اند اما تمام ساختار سایت آماده است: ثبت‌نام، ورود، پنل کاربر و پنل مدیر.</p>
+<div style="display:flex;gap:12px;margin-top:16px">
+  <a class="btn" href="{{ url_for('register') }}">ثبت‌نام</a>
+  <a class="btn" href="{{ url_for('login') }}">ورود</a>
+</div>
+{% endblock %}
